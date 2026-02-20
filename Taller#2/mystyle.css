@@ -1,0 +1,132 @@
+
+/* aqio se hace la configuracion del container del header, donde se hace la asignacion respectva de los tamaños y el tipo de container */
+.grid-container {
+    display: grid;
+    grid-template-columns: 33% 67%;
+    gap: 10px;
+
+
+}
+
+/* esta es la configuracion del container del header donde se establece el color del titulo y el logo */
+.grid-container div {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    color: blueviolet;
+
+}
+
+/* aqui se hacen las respectivas modificaciones al item del titulo  */
+#titulo {
+
+    text-align: left;
+    padding-left: 110px;
+}
+
+/* aqui se hacen las configuracion para el logo el cual se alinea a la derecha */
+#logo {
+    text-align: left 2px;
+}
+
+/* aqui tenemos las modificaciones que se le hacen al container del main */
+.grid-containers-main {
+
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+
+
+}
+
+/* aqui se manejan las modicaciones en el div interno del div del main, para configrar las divisiones internas */
+.grid-containers-main div {
+
+    padding-right: 5px;
+    padding-left: 5px;
+    border-radius: 10px;
+    text-align: center;
+    padding-bottom: 5px;
+   
+
+}
+
+/* SECCIONES se manejaron de forma individual para tener diferentes configuraciones en cada seccion devido a que cada una de ellas tiene diferentes alineaciones */
+#Seccion1 {
+
+    text-align: right;
+    background-color: #e05d5d;
+    
+
+}
+/* secciones 2 tiene alineacion al centro */
+#Seccion2 {
+
+    text-align: center;
+    background-color: #afe5a0;
+}
+
+/* seccion 3 alineacion izquierda */
+#Seccion3 {
+    text-align: left;
+    background-color: #5d7bdf;
+
+}
+
+/* seccion 4 alineacion a la izquierda */
+#Seccion4 {
+    text-align: left;
+    background-color: #5d7bdf;
+}
+
+/* seccion 5 alineacion al centro */
+#Seccion5 {
+    text-align: center;
+    background-color: #afe5a0;
+
+}
+
+/* seccion 6 alineacion a la derecha */
+#Seccion6 {
+    text-align: right;
+    background-color: #e05d5d;
+
+}
+
+/* tenemos la configuracion de la clase miniLogo debido a que se repite más de una vez se implemento como clase */
+.miniLogo{
+    
+    padding-bottom: 0;
+    padding-top: 1px;
+ 
+}
+
+/* aqui se hacen las respectivas configuracion a la clase button, las cuales son: alineacion central, un color de fondo y un padding */
+.button button {
+ 
+    background: #487fec;
+    padding: 10px;
+    
+}
+
+/* aqui se hacen las configuraciones para el footer como viene a ser el color, borde, margen, alineacion y el padding */
+.grid-container-footer div {
+
+    background-color: #d5afa2;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-align: center;
+    padding: 20px;
+
+}
+
+/* aqui se hace la configuracion del texto interno del footer como la alineacion, padding y el fontzise */
+#texto-footer {
+    text-align: left;
+    padding: 0%;
+    font-size: 17px;
+
+
+}
